@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My Love Letter</title>
+<style>
+*{box-sizing:border-box}
+body{
+margin:0;
+min-height:100vh;
+display:grid;
+place-items:center;
+background:#1a102b;
+color:white;
+font-family:Arial;
+overflow:hidden;
+}
+h1{color:#f8bbd0}
+.container{text-align:center}
+.envelope{
+position:relative;
+width:280px;
+height:180px;
+margin:100px auto 30px;
+background:#c084fc;
+border-radius:5px;
+}
+.flap{
+position:absolute;
+inset:0;
+background:#f8bbd0;
+clip-path:polygon(0 0,100% 0,50% 60%);
+transform-origin:top;
+animation:open 2s forwards;
+}
+.letter{
+position:absolute;
+background:white;
+color:#880e4f;
+width:230px;
+height:150px;
+left:25px;
+top:15px;
+padding:20px 10px;
+border-radius:5px;
+animation:rise 3s 1s forwards;
+}
+.letter p{margin:12px 0}
+.heart{color:#ec4899;font-size:28px}
+@keyframes open{
+to{transform:rotateX(180deg)}
+}
+@keyframes rise{
+to{transform:translateY(-125px)}
+}
+</style>
+</head>
+<body>
+<div class="container">
+<h1>My Love Letter 💌</h1>
+<div class="envelope">
+<div class="letter">
+<p>Dear You,</p>
+<p>You are special!</p>
+<p>With Love <span class="heart">♥</span></p>
+</div>
+<div class="flap"></div>
+</div>
+<p>Made with love ♥</p>
+</div>
+</body>
+</html>
